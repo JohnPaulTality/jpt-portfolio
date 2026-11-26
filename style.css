@@ -1,0 +1,400 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(
+        ellipse at top right,
+        #12382f,
+        #080d15 55%
+    );
+    background-size: 200% 200%;
+    animation: backgroundGlow 12s ease infinite;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #080d15;
+    border-bottom: 1px solid #243141;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #6ee7b7;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #6ee7b7;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 30px;
+}
+
+section {
+    padding: 80px 0;
+    scroll-margin-top: 100px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.status {
+    color: #6ee7b7;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: #6ee7b7;
+    min-height: 1.7em;
+}
+
+p {
+    color: #94a3b8;
+    margin: 15px 0;
+}
+
+/* =========================
+   PROFILE PHOTO
+========================= */
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 3px solid #6ee7b7;
+    box-shadow: 0 0 30px rgba(110, 231, 183, 0.2);
+    display: block;
+    margin-bottom: 25px;
+    transition: 0.4s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 45px rgba(110, 231, 183, 0.4);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button {
+    display: inline-block;
+    background: #6ee7b7;
+    color: #080d15;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(110, 231, 183, 0.3);
+}
+
+/* =========================
+   PYTHON TERMINAL CARD
+========================= */
+
+.terminal {
+    background: #111b29;
+    border: 1px solid #243141;
+    border-radius: 15px;
+    overflow: hidden;
+    min-width: 0;
+    box-shadow: 0 0 40px #6ee7b710;
+}
+
+.terminal-header {
+    background: #192536;
+    padding: 12px 20px;
+    color: #94a3b8;
+}
+
+pre {
+    color: #6ee7b7;
+    padding: 25px;
+    font-size: 14px;
+    overflow-x: auto;
+}
+
+/* =========================
+   SECTION LABELS
+========================= */
+
+.section-number {
+    color: #6ee7b7;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* =========================
+   EDUCATION AND SKILL CARDS
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(240px, 100%), 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    background: #111b29;
+    padding: 30px;
+    border: 1px solid #243141;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #6ee7b7;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(110, 231, 183, 0.1);
+}
+
+.card h3 {
+    color: #6ee7b7;
+}
+
+/* =========================
+   PROJECT SECTION
+========================= */
+
+.role {
+    color: #6ee7b7;
+    font-size: 14px;
+}
+
+.project-card {
+    padding: 35px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    border-top: 1px solid #243141;
+    text-align: center;
+    color: #94a3b8;
+    padding: 30px;
+}
+
+/* =========================
+   ANIMATED BACKGROUND
+========================= */
+
+@keyframes backgroundGlow {
+    0%, 100% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    animation: fadeUp 0.8s ease both;
+}
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 50px 0;
+        scroll-margin-top: 150px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .profile-photo {
+        width: 130px;
+        height: 130px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    pre {
+        font-size: 12px;
+        padding: 15px;
+    }
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    body {
+        animation: none;
+    }
+
+    .reveal {
+        animation: none;
+    }
+
+    .card,
+    .button,
+    .profile-photo {
+        transition: none;
+    }
+}
+.hero-content .button {
+    margin-right: 15px;
+}
+@media (max-width: 768px) {
+    nav {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .nav-links {
+        gap: 8px 12px;
+        font-size: 13px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .profile-photo {
+        margin: 0 auto 25px;
+    }
+
+    .hero-content .button {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .hero {
+        padding-top: 40px;
+    }
+}
