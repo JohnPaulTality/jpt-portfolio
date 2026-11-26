@@ -4,6 +4,7 @@ from pathlib import Path
 html = """
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,6 +14,7 @@ html = """
 
 <body>
 
+    <!-- NAVIGATION -->
     <nav>
         <a class="logo" href="#home">JPT.dev</a>
 
@@ -28,10 +30,15 @@ html = """
 
     <main>
 
+        <!-- HOME -->
         <section class="hero" id="home">
 
             <div class="hero-content">
-            <img src="assets/profile.png" alt="John Paul Tality" class="profile-photo">
+
+                <img src="assets/profile.png"
+                     alt="John Paul Tality"
+                     class="profile-photo">
+
                 <span class="status">
                     AVAILABLE FOR INTERNSHIP
                 </span>
@@ -48,13 +55,18 @@ html = """
 
                 <a class="button" href="#projects">
                     Explore My Work
-                    <a class="button" href="assets/resume.pdf" download>
-    Download CV
-</a>
                 </a>
+
+                <a class="button"
+                   href="assets/resume.pdf"
+                   download>
+                    Download CV
+                </a>
+
             </div>
 
             <div class="terminal">
+
                 <div class="terminal-header">
                     profile.py
                 </div>
@@ -66,12 +78,17 @@ class Developer:
     focus = "Software Quality"
     status = "Always Learning"
                 </pre>
+
             </div>
 
         </section>
 
+        <!-- ABOUT ME -->
         <section id="about">
-            <span class="section-number">01 / ABOUT ME</span>
+
+            <span class="section-number">
+                01 / ABOUT ME
+            </span>
 
             <h2>Who am I?</h2>
 
@@ -84,27 +101,50 @@ class Developer:
                 software testing, AI-assisted development,
                 and continuous learning.
             </p>
+
         </section>
-<section id="education">
-    <span class="section-number">EDUCATION</span>
-    <h2>My Academic Journey</h2>
 
-    <div class="skills-grid">
-        <div class="card">
-            <h3>Bachelor of Science in Information Technology</h3>
-            <p>University of Cebu - Lapu-Lapu and Mandaue</p>
-            <span class="role">Present</span>
-        </div>
+        <!-- EDUCATION -->
+        <section id="education">
 
-        <div class="card">
-            <h3>Senior High School - STEM</h3>
-            <p>Benthel Asia School of Technology</p>
-            <span class="role">Completed</span>
-        </div>
-    </div>
-</section>
+            <span class="section-number">
+                02 / EDUCATION
+            </span>
+
+            <h2>My Academic Journey</h2>
+
+            <div class="skills-grid">
+
+                <div class="card">
+                    <h3>
+                        Bachelor of Science in Information Technology
+                    </h3>
+
+                    <p>
+                        University of Cebu - Lapu-Lapu and Mandaue
+                    </p>
+
+                    <span class="role">Present</span>
+                </div>
+
+                <div class="card">
+                    <h3>Senior High School - STEM</h3>
+
+                    <p>Benthel Asia School of Technology</p>
+
+                    <span class="role">Completed</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
         <section id="skills">
-            <span class="section-number">02 / SKILLS</span>
+
+            <span class="section-number">
+                03 / SKILLS
+            </span>
 
             <h2>My Technical Skills</h2>
 
@@ -136,24 +176,58 @@ class Developer:
                 </div>
 
             </div>
-        </section>
-<section id="soft-skills">
-    <span class="section-number">PERSONAL STRENGTHS</span>
-    <h2>My Soft Skills</h2>
 
-    <div class="skills-grid">
-        <div class="card">Analytical and Critical Thinking</div>
-        <div class="card">Problem-Solving</div>
-        <div class="card">Technical Troubleshooting</div>
-        <div class="card">Adaptability</div>
-        <div class="card">Team Collaboration</div>
-        <div class="card">Continuous Learning</div>
-        <div class="card">Time Management</div>
-    </div>
-</section>
+        </section>
+
+        <!-- SOFT SKILLS -->
+        <section id="soft-skills">
+
+            <span class="section-number">
+                04 / PERSONAL STRENGTHS
+            </span>
+
+            <h2>My Soft Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="card">
+                    Analytical and Critical Thinking
+                </div>
+
+                <div class="card">
+                    Problem-Solving
+                </div>
+
+                <div class="card">
+                    Technical Troubleshooting
+                </div>
+
+                <div class="card">
+                    Adaptability
+                </div>
+
+                <div class="card">
+                    Team Collaboration
+                </div>
+
+                <div class="card">
+                    Continuous Learning
+                </div>
+
+                <div class="card">
+                    Time Management
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
         <section id="projects">
 
-            <span class="section-number">03 / PROJECTS</span>
+            <span class="section-number">
+                05 / PROJECTS
+            </span>
 
             <h2>Featured Project</h2>
 
@@ -187,31 +261,50 @@ class Developer:
             </div>
 
         </section>
-<section id="contact">
-    <span class="section-number">GET IN TOUCH</span>
-    <h2>Let's Connect</h2>
 
-    <div class="card">
-        <h3>Open to Internship Opportunities</h3>
+        <!-- CONTACT -->
+        <section id="contact">
 
-        <p>
-            Interested in working together?
-            Feel free to reach out to me.
-        </p>
+            <span class="section-number">
+                06 / GET IN TOUCH
+            </span>
 
-        <a class="button"
-           href="mailto:johnpaultality3@gmail.com">
-            Email Me
-        </a>
-    </div>
-</section>
+            <h2>Let's Connect</h2>
+
+            <div class="card">
+
+                <h3>Open to Internship Opportunities</h3>
+
+                <p>
+                    Interested in working together?
+                    Feel free to reach out to me.
+                </p>
+
+                <p>
+                    Email: johnpaultality3@gmail.com
+                </p>
+
+                <a class="button"
+                   href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=johnpaultality3@gmail.com">
+                    Email Me
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer>
         Designed and built by John Paul C. Tality
     </footer>
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
+
 </body>
+
 </html>
 """
 
