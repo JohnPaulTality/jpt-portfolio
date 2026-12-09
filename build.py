@@ -233,6 +233,41 @@ class Developer:
 
             <div class="card project-card">
 
+                <h3>LevelUp</h3>
+
+                <span class="role">
+                    Web Developer
+                </span>
+
+                <p>
+                    A responsive self-improvement web application for
+                    managing goals, habits, tasks, study, fitness,
+                    productivity, and achievements.
+                </p>
+
+                <p>
+                    Features include account authentication, cloud
+                    synchronization, offline support, smart
+                    recommendations, progress tracking, and email
+                    verification.
+                </p>
+
+                <p>
+                    Technologies: React, Vite, Tailwind CSS,
+                    Supabase, Brevo, GitHub, and Vercel.
+                </p>
+
+                <a class="button"
+                   href="https://level-up-sigma-orcin.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit Live Project
+                </a>
+
+            </div>
+
+            <div class="card project-card" style="margin-top: 20px;">
+
                 <h3>GreenGuard AI</h3>
 
                 <span class="role">
