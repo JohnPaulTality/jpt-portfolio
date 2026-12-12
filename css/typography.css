@@ -1,0 +1,32 @@
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+p {
+    font-family: var(--font-body);
+    line-height: 1.7;
+}
+
+.mono {
+    font-family: var(--font-mono);
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+#about h2 {
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.1;
+    margin: 20px 0 30px;
+}
+
+#about p {
+    max-width: 760px;
+    font-size: 17px;
+    color: #a3a3a3;
+    line-height: 1.8;
+}

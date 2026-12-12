@@ -1,0 +1,77 @@
+/* BUTTONS */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    border: 1px solid var(--accent);
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.button:hover {
+    background: var(--text-primary);
+    color: var(--bg-primary);
+    border-color: var(--text-primary);
+    box-shadow: none;
+    transform: translateY(-3px);
+}
+
+/* STATUS */
+
+.status {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* CARDS */
+
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    transition: var(--transition);
+}
+
+.card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: none;
+}
+
+.card h3 {
+    color: var(--text-primary);
+}
+
+.card p {
+    color: #a3a3a3;
+}
+
+/* SECTION LABELS */
+
+.section-number {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.role {
+    color: var(--accent);
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    border-color: var(--border);
+    color: var(--text-secondary);
+}

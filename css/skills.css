@@ -1,0 +1,110 @@
+.skills-heading {
+    font-size: clamp(36px, 5vw, 64px);
+    margin: 24px 0 50px;
+}
+
+.technical-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.skill-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    transition: var(--transition);
+}
+
+.skill-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.skill-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: #c6ff0010;
+    color: var(--accent);
+    border-radius: 10px;
+    font-family: var(--font-mono);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.skill-card h3 {
+    font-size: 22px;
+    margin: 24px 0 20px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    padding: 7px 12px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+@media (max-width: 1024px) {
+    .technical-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .technical-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SOFT SKILLS */
+
+.soft-skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.soft-skill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 24px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 15px;
+    transition: var(--transition);
+}
+
+.soft-skill::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.soft-skill:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .soft-skill {
+        width: 100%;
+    }
+}

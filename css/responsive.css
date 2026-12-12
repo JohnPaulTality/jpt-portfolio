@@ -1,0 +1,50 @@
+@media (max-width: 1024px) {
+    section {
+        padding: 90px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --header-offset: 96px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    main {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        padding: 44px 0;
+    }
+
+    .hero#home {
+        gap: 36px;
+        padding: 44px 0;
+    }
+
+    .hero .hero-content h1 {
+        font-size: clamp(40px, 13vw, 52px);
+    }
+
+    .education-heading,
+    .skills-heading,
+    .projects-heading {
+        margin-bottom: 36px;
+    }
+
+    .education-item,
+    .skill-card,
+    .project-content {
+        padding: 22px;
+    }
+
+    .contact-panel {
+        padding-inline: 18px;
+    }
+}
